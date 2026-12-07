@@ -9,7 +9,7 @@ pub_last:       ' <span class="badge badge-pill badge-publication badge-success"
 pub_date:       "2026"
 abstract: >-
   Sex-specific phenotypes arise from complex interactions among genetic, epigenetic, hormonal, and environmental factors throughout development and across the lifespan. Here, we review diverse genetic and environmental sex-determination systems and integrate evidence across vertebrates and invertebrates to propose a unified framework in which sex-specific phenotypes emerge from dynamic interactions between genomes, epigenomes, and environments.
-cover:          /assets/images/covers/cover4.jpg
+cover:          /assets/images/covers/annualreviews.jpg
 authors:
   - Meihong Shi*
   - Gunjan Singh*
